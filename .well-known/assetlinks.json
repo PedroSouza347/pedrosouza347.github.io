@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.pedrosouza347.quantosbecks",
+      "sha256_cert_fingerprints": [
+        "23:F0:8F:B5:6B:87:3A:27:00:18:31:FD:F3:83:38:A5:B7:38:F2:B6:B6:08:78:CF:74:EF:98:A0:A3:3A:F0:CB"
+      ]
+    }
+  }
+]
